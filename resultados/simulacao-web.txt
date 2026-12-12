@@ -1,0 +1,5 @@
+===SIMULACAO DE AUTENTICACAO WEB===
+Tentativa 1: NEGADO
+Tentativa 2: NEGADO
+Tentativa 3: SUCESSO
+Simulacao Local encerrada.

@@ -1,0 +1,4 @@
+=== AUTENTICACAO COM PROTECAO ===
+ACESSO NEGADO - Falhas:1
+ACESSO NEGADO - Falhas:2
+BLOQUEIO: limite de tentativas atingido. 

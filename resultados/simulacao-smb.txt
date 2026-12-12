@@ -1,0 +1,6 @@
+=== SIMULACAO PASSWORD SPRAYING ===
+lab_rh: ACESSO NEGADO
+lab_financeiro: SUCESSO
+lab_ti: ACESSO NEGADO
+Sucessos: 1
+Falhas: 2

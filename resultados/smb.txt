@@ -1,0 +1,14 @@
+# Nmap 7.99 scan initiated Fri Dec 11 23:59:37 2026 as: /usr/lib/nmap/nmap --privileged -p 445 --script smb-protocols -oN resultados/smb.txt 192.168.56.101
+Nmap scan report for 192.168.56.101
+Host is up (0.00036s latency).
+
+PORT    STATE SERVICE
+445/tcp open  microsoft-ds
+MAC Address: 08:00:27:2F:7E:F7 (Oracle VirtualBox virtual NIC)
+
+Host script results:
+| smb-protocols: 
+|   dialects: 
+|_    NT LM 0.12 (SMBv1) [dangerous, but default]
+
+# Nmap done at Fri Dec 11 23:59:37 2026 -- 1 IP address (1 host up) scanned in 0.17 seconds

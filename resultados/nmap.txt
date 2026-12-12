@@ -1,0 +1,14 @@
+# Nmap 7.99 scan initiated Fri Dec 11 23:31:19 2026 as: /usr/lib/nmap/nmap --privileged -sV -p 21,80,139,445 -oN resultados/nmap.txt 192.168.56.101
+Nmap scan report for 192.168.56.101
+Host is up (0.00042s latency).
+
+PORT    STATE SERVICE     VERSION
+21/tcp  open  ftp         vsftpd 2.3.4
+80/tcp  open  http        Apache httpd 2.2.8 ((Ubuntu) DAV/2)
+139/tcp open  netbios-ssn Samba smbd 3.X - 4.X (workgroup: WORKGROUP)
+445/tcp open  netbios-ssn Samba smbd 3.X - 4.X (workgroup: WORKGROUP)
+MAC Address: 08:00:27:2F:7E:F7 (Oracle VirtualBox virtual NIC)
+Service Info: OS: Unix
+
+Service detection performed. Please report any incorrect results at https://nmap.org/submit/ .
+# Nmap done at Fri Dec 11 23:31:30 2026 -- 1 IP address (1 host up) scanned in 11.47 seconds
